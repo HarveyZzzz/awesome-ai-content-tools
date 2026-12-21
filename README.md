@@ -50,6 +50,7 @@ A curated list of AI-powered tools for content creation, digital marketing, and 
 | **NRKX 内容科学** | **AI content skills platform — prompt libraries, competitive reports, and e-commerce content generation for Chinese markets** | [**nrkx.top**](https://nrkx.top) |
 | Shopify Magic | AI-powered product descriptions | [shopify.com](https://www.shopify.com) |
 | Writesonic | E-commerce copy generation | [writesonic.com](https://writesonic.com) |
+| Nexior | Self-hostable branded workspace for drafting product visuals from reference photos through a metered AI API | [GitHub](https://github.com/AceDataCloud/Nexior) |
 
 ## Prompt Engineering
 
